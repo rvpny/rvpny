@@ -43,7 +43,7 @@
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **LogiCek** | Web application built with TypeScript | `TypeScript` | [Repo](https://github.com/rvpny/LogiCek) · [Live](https://logicek.vercel.app) |
-| **rvp-set-activity** | RVP SET Discord Activity integration | `JavaScript` | [Repo](https://github.com/rvpny/rvp-set-activity) |
+| **rvp-activity** | RVP SET Discord Activity integration | `JavaScript` | [Repo](https://github.com/rvpny/rvp-activity) |
 | **ibento** | Web platform & event management | `PHP` | [Repo](https://github.com/rvpny/ibento) |
 | **vaygor** | Web application built with PHP | `PHP` | [Repo](https://github.com/rvpny/vaygor) |
 
@@ -59,10 +59,6 @@
   <img src="https://github-readme-stats.vercel.app/api?username=rvpny&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF" height="150" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rvpny&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=8B949E" height="150" alt="Top Languages" />
 </div>
-
----
-
-### Contribution Snake
 
 <div align="center">
   <picture>
