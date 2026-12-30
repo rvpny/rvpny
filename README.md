@@ -43,7 +43,7 @@
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **LogiCek** | Web application built with TypeScript | `TypeScript` | [Repo](https://github.com/rvpny/LogiCek) · [Live](https://logicek.vercel.app) |
-| **rvp-activity** | RVP SET Discord Activity integration | `JavaScript` | [Repo](https://github.com/rvpny/rvp-activity) |
+| **rvp-activity** | RVP Discord Activity integration | `JavaScript` | [Repo](https://github.com/rvpny/rvp-activity) |
 | **ibento** | Web platform & event management | `PHP` | [Repo](https://github.com/rvpny/ibento) |
 | **vaygor** | Web application built with PHP | `PHP` | [Repo](https://github.com/rvpny/vaygor) |
 
